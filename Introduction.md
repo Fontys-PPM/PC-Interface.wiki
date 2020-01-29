@@ -1,0 +1,1 @@
+The interface software was created to provide a user friendly interface to the Pick and Place Machine. It establishes a connection over TCP/IP to the PLC.
