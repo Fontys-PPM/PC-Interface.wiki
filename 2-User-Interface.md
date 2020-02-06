@@ -36,5 +36,8 @@ In this tab the CSV file is read in and based on the contents the commands are p
 
 All the commands can be send in sequence by pressing the "Send Batch" button. For the in-depth working of this function please advise chapter 5.
 
+> This feature is nice for demo's and opendays ;)
+
 
 <figure><img src="images/2/UIbatch.png"><figcaption>the batch processing tab</figcaption></figure>
+
