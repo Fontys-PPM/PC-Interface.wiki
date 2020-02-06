@@ -57,3 +57,52 @@ Example for powering on the motors and home the axes:
 ```
 CPOWERON;
 ```
+
+## How its done in code
+firstly the data inputted by the user is retreveid 
+
+```C++
+
+ //Get values from the line edits
+        int x = (int)( ui->txt_xPosition->text().toFloat() * 10000);
+        int y = (int)( ui->txt_yPosition->text().toFloat() * 10000);
+        int z = 0;
+        int p = (int)( ui->txt_phiPosition->text().toFloat() * 10000);
+
+```
+
+Then the leading zero's are added 
+
+```C++
+        //Add leading zeros
+        int n_zero = 8;
+        std::string stringX = std::string(n_zero - std::to_string(x).length(), '0') + std::to_string(x);
+        std::string stringY = std::string(n_zero - std::to_string(y).length(), '0') + std::to_string(y);
+        std::string stringZ = std::string(n_zero - std::to_string(z).length(), '0') + std::to_string(z);
+        std::string stringP = std::string(n_zero - std::to_string(p).length(), '0') + std::to_string(p);
+```
+
+Finally the command is parsed 
+
+```C++
+        //Parse command
+        command = "CMOVE;" + QString::fromStdString(stringX) + ";" + QString::fromStdString(stringY) +
+                ";" + QString::fromStdString(stringZ) +";"+ QString::fromStdString(stringP) +";" ;
+
+```
+
+In order to prevent overflow on th UI side the input boxes are protected with an input validator which only allows numbers using the following format xxx.xxxx
+```C++
+ //set the validator for the x,y,phi line edits
+    QRegExp rx("^[0-9]{1,3}([.][0-9]{1,4})?$");
+    QValidator *validator = new QRegExpValidator(rx, this);
+```
+
+Then the validator is linked to the line edits in the UI
+
+```C++
+    ui->txt_xPosition->setValidator(validator);
+    ui->txt_yPosition->setValidator(validator);
+    ui->txt_phiPosition->setValidator(validator);
+```
+

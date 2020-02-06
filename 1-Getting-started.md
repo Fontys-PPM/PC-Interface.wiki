@@ -23,7 +23,7 @@ Upon downloading it promts for a user name / login. (feel in to your liking or s
 
 Nextly a selection menu pops up which promps you to choose which extensions are going to be installed. Mark the boxes as seen in the image bewlow
 
-<figure><img src="images/install.png"><figcaption>Installation option that are required to run the solution</figcaption></figure>
+<figure><img src="images/1/install.png"><figcaption>Installation option that are required to run the solution</figcaption></figure>
 
 ## Cloning this REPO
 Make sure you install GIT using the following <a href="https://git-scm.com/download/win">link</a>
@@ -52,4 +52,4 @@ The solution connects to the PLC over a TCP/IP connection at `10.101.10.150` whi
 
 To fix this change the subnet mask settings to 255.0.0.0 and pick a static IP adress in that subnet mask. 
 
-<figure><img src="images/ipsettings.png"><figcaption>Configuring the network adaptor settings to connect with the PLC</figcaption></figure>
+<figure><img src="images/1/ipsettings.png"><figcaption>Configuring the network adaptor settings to connect with the PLC</figcaption></figure>
