@@ -44,7 +44,7 @@ All commands must be 8 byte long (1 char = 1 byte).
 
 
 ## 8 Byte Arguments
-The 8 byte long arguments are meant to represent a hundreth of a micrometer. Therefore 0.01 &mu;m would be represented by "00000001". Therefore the maximum position represents tens of centimeters. For example "90000000" equals 90cm.
+The 8 byte long arguments are meant to represent a hundreth of a micrometer. Therefore 0.01 &mu;m would be represented by "00000001". Therefore the maximum position represents tens of centimeters. For example "90000000" equals 90cm. The unit for the &phi; axis is still undetermined. 
 
 ## Example Commands
 An example of the absolute position command:
