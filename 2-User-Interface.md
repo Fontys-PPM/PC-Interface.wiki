@@ -1,1 +1,20 @@
+# The user interface
 The interface software was created to provide a user friendly interface to the Pick and Place Machine. It establishes a connection over TCP/IP to the PLC.
+
+## general layout
+The program consists of three tabs namely:
+* Debug
+* Settings
+* Batch Processing
+
+<figure><img src="images/2/UI.png"><figcaption>General layout off the debug tab</figcaption></figure>
+
+## The debug window
+
+<figure><img src="images/2/UIwithMarkings.png"><figcaption>General layout off the debug tab</figcaption></figure>
+
+1. The IP addres and port of the PLC are inputted here (the connect and disconnect buttons are obsolete)
+2. Used to enable and home the motors. The disable command only works when the machine is not moving and thus not suitable for an emergency button
+3. Clears the console and sends a non-standard ping to the PLC
+4. Moves the various stages with the move command
+5. when the checkbox is checked the command string is previewed before its send to the plc, otherwise all other action buttons send immediately     
