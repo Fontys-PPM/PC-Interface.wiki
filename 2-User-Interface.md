@@ -7,7 +7,7 @@ The program consists of three tabs namely:
 * Settings
 * Batch Processing
 
-<figure><img src="images/2/UI.png"><figcaption>General layout off the debug tab</figcaption></figure>
+<figure><img src="images/2/UI2.png"><figcaption>General layout off the debug tab</figcaption></figure>
 
 ## The debug window
 
@@ -29,7 +29,7 @@ The program consists of three tabs namely:
 
 In this tab, it is possible to offset all the positions from the CSV file by the same amount.
 
-<figure><img src="images/2/UIsettings.png"><figcaption>the settings tab</figcaption></figure>
+<figure><img src="images/2/UIsettings2.png"><figcaption>the settings tab</figcaption></figure>
 
 ## Batch processing 
 In this tab, the CSV file is read in and based on the contents the commands are parsed. The offset set in the previous tab is taken into account during this process. 
